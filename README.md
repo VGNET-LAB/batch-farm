@@ -7,3 +7,4 @@ badge 4
 badge 5
 badge 6
 badge 7
+badge 8
