@@ -5,3 +5,4 @@ badge 2
 badge 3
 badge 4
 badge 5
+badge 6
