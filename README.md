@@ -9,3 +9,4 @@ badge 6
 badge 7
 badge 8
 badge 9
+badge 10
